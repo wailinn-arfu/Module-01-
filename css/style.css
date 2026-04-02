@@ -1,0 +1,695 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/* select import and select 3 click and paste at top only ( not need the <style></style>) */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+    border: none;
+    outline: none;
+    background: none;
+}
+a{
+    text-decoration: none;   
+}
+ul, ol{
+    list-style: none;
+}
+/* ---------------This is the whole thing of CSS command above---------------- */
+
+main{
+    padding: 2rem;
+}
+
+/* ----------------------This is the header page bellow------------- */
+header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    /* position: sticky;
+    top: 0; */
+    box-shadow: 0 8px 10px #0003;
+    /* 1st=horizonal, 2nd=vertcal, 3rd=blur, 4th=color (rgba= */
+    padding: 8px 16px;
+
+
+    /* -----------for shop page image -----------  */
+    z-index:10;
+
+    /* When header want to be - sticky */
+    position: sticky;
+    top: 0px;
+}
+
+.logo_image{
+    width: 80px;
+    height: 80px;
+}
+.logo_img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    /* cover / fill */
+}
+/* ---------------Selector ကို ၂ခု သုံးခြင်း----------------- */
+.menu_list, .icon_list{
+    display: flex;
+    gap: 16px;
+}
+.menu_link{
+    color:#000;
+    text-transform: capitalize;
+    /* lowercas, uppercase */
+    background-color: #f0f0f0;
+    padding: 8px 16px;
+    font-size: 16px;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+
+/* ----menu-link: hover ဆို ထောက်မှအလုပ်လုပ်------ */
+/* -----menu-link:hoverကိုမှ classကို classထပ်ခေါ် > active ထပ်ထဲ့ပေးပါ------ */
+/* --------------------------active effect---- ထည့်နည်း-------------- */
+.menu_link:hover, .menu_link.active{
+    background-color: #ed1b26;
+    color: white;
+    /* word-spacing: 10px; */
+    letter-spacing: 2px;
+    /* font-style: italic; */
+}
+
+/* ----------------------------icon effect--- */
+.icon_item{
+    width: 48px;
+    height: 48px;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+    /* Method-1 */
+    /* text-align: center;
+    line-height: 48px; */
+    /* method-2 */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+/* ------------------------Hamburger Start_______ */
+.icon_item.hamburger{
+    display: none;
+}
+/* ---------Hamburger End-------------- */
+.icon_item:hover{
+    background-color: #ed1b26;
+}
+
+.icon_link{
+    color: #000;
+    transition: 0.3s;
+}
+
+.icon_item:hover .icon_link{
+    color: white;
+
+    transform: rotate(360deg);
+    
+}
+/* -----------------this is the end of header page above--------------- */
+/* -----------------This is the footer page bellow------------ */
+footer{
+    display: grid;
+    /* grid-template-columns: 1fr 1fr 1fr 1fr; */
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    padding: 1rem 2rem;
+
+    border-top: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.footer_title{
+    margin-top: 10px;
+    font-size: 20px;
+    text-transform: capitalize;
+    margin-bottom: 1rem;
+
+}
+
+.footer_list{
+    display: flex;
+    flex-direction: column;
+    gap:0.5rem;
+}
+
+.footer_link{
+    text-transform: capitalize;
+    color: black;
+    font-size: 1rem;
+
+    transition: 0.3s;
+}
+
+.footer_link:hover{
+    color:#ed1b26;
+    /* transform: translateX(10px); */
+    margin: 5px;
+    letter-spacing: 2px;
+}
+/* ------------------branding icon > CSS ------------- */
+.social_list{
+    display: flex;
+    flex-direction: row;
+    gap: 1rem;
+}
+
+.social_item{
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+}
+/* -------------------------------Social Icon color----------- */
+.social_link{
+    color: black;
+    font-size: 1.1rem;
+}
+
+.social_link.facebook {
+    color: blue;
+}
+
+.social_link.telegram{
+    color: skyblue;
+}
+
+.social_link.viber{
+    color: purple;
+}
+
+.social_link.youtube{
+    color: red;
+}
+
+.social_link.facebook{
+    color: blue;
+}
+/* ---------------------this is the end of footer page above------------ */
+/* ---------------------This is Contact us page bellow---------------- */
+
+.page_title{
+    text-align: center;
+    font-size: 2rem;
+    color: #000;
+    margin-bottom: 20px;
+}
+
+.form_container{
+    /* background-color: green; */
+    max-width: 600px;
+    margin: 0 auto;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3) ;
+    padding: 2rem;
+    border-radius: 1rem;
+    margin-bottom: 2.5rem;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.form_input{
+    border: 1px solid #000;
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    color: black;
+    font-size: 0.9rem;
+    width: 100%;
+}
+
+/* ------------------------------------focus Efect--- */
+.form_input:focus{
+    border-color: #ed1b26;
+}
+
+.form_input::placeholder{
+    /* font-weight: bold; */
+    /* color:#ed1b26; */
+    font-style: italic;
+}
+.form_input.textarea{
+    height: 200px;
+    resize: none;
+}
+/* -----------------------------------------Focus End----- */
+/* ------------------------------display > grid------------ */
+.form_group{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* method-1 > gtc: 1fr; */
+    /* method-2 > gtc: repeat(2 ခု ကို , 1fr; */
+    gap: 1rem;
+}
+
+.btn{
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+    background-color: #ed1b26;
+    border-radius: 5px;
+    color: white;
+
+    border: 1px solid #ed1b26;
+    font-size: 1rem;
+
+    transition: 0.3s;
+    cursor: pointer;
+}
+/* --------------------------background Hover effect > transparent-------------- */
+.btn:hover{
+    background: transparent;
+    color: #ed1b26;
+}
+/* ----------------------This is the end of Contact page-------------- */
+
+/* ------------this is login form page bellow--------- */
+
+.login_title{
+    text-align: center;
+    font-size: 2rem;
+    color: #000;
+    margin-bottom: 20px;
+}
+.login_container{
+    max-width: 400px;
+    /* height: 600px; */
+    margin: 0 auto;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns:1fr;
+    gap: 1rem;
+
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+    border-radius: 1rem;
+    margin-bottom: 50px;
+}
+
+/* .check_box{ */
+    /* margin-left: 0 auto;
+    font-size: .9rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px; */
+/* } */
+/* ------------Classroom lecture---------Start */
+.check_box{
+    display: flex;
+    gap: 0.5rem;
+}
+.check_box input{
+    accent-color: #ed1b26;;
+
+}
+/* ----- input[type] */
+.check_box label{
+    font-size: .9rem;
+    color: #000;
+    text-transform: capitalize;
+    cursor: pointer;
+
+}
+.forget_register{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.forget_register a{
+    font-size: 0.9rem;
+    color: #000;
+    text-transform: capitalize;
+
+}
+.forget_register a:last-child{
+    color: #ed1b26;
+}
+
+.forget_register a:nth-child(1){
+    color: #000;
+}
+
+/* --------Class lecture-------End */
+.check_box .forget{
+    font-size: .9rem;
+    margin-left: 80px;
+}
+.login_container .btn{
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.login_container a{
+    color:#ed1b26;
+    text-align: center;
+    transition: 0.3s;
+}
+.login_container a:hover{
+    color: #000;
+    /* letter-spacing: 2px; */
+    /* text-decoration: double ; */
+}
+.login_pg{
+    font-size: 0.9rem;
+    margin: 0 auto;
+}
+/* -------------------This is end of Login form above--------- */
+
+/* -----------This is Register page bellow----------- */
+.reg_title{
+    text-align: center;
+    font-size: 2rem;
+    color: #000;
+    margin-bottom: 20px;
+}
+.reg_container{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+    border-radius: 1rem;
+
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+
+    margin-bottom: 50px;
+}
+.reg_container .check_box{
+    display: flex;
+    justify-content: start;
+}
+.name_group, .pw_group{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.age_group{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+}
+.reg_container .btn{
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.reg{
+    text-align: center;
+}
+
+.term .con{
+    color: #ed1b26;
+}
+.reg_container .goback{
+    display: flex;
+    justify-content: center;
+    align-items:center ;
+    gap: 10px;
+}
+.reg a{
+    color: #ed1b26;
+    margin-bottom: 40px;
+    transition: 0.3s;
+}
+.reg a:hover{
+    color: #000;
+    text-decoration: dashed;
+}
+/* --------------This is the end of Register page above-------- */
+
+/* ------------Shop page------------- */
+ .product_container{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 2rem;
+ }
+
+ .product_item{
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.3);
+    padding: 1.5rem;
+    border-radius: 10px;
+ }
+
+ .product_image{
+    width: 100%;
+    height: 17rem;
+    overflow: hidden; 
+    /* --------------------------Overfloww : hidden _____  */
+ }
+
+ .product_img{
+    width: 100%; 
+    height: 100%;
+    object-fit: contain;
+    /* ------------------object fit----------------------  */
+    transition: 0.3s;
+
+ }
+.product_img:hover{
+    transform: scale(1.2);
+}
+/* ------------Image Hover Effect---------------- */
+
+.product_info{
+    /* -------------margin-block/ margin-inline-------------- */
+    margin-block: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    /* -------------------Display flex colunm--------  */
+}
+
+.product_title {
+    font-size: 1.2rem;
+    color: #000;
+
+}
+.product_price{
+    color: #ed1b26;
+    font-size: 1rem;
+
+}
+.product_description{
+    font-size: 1rem;
+    color: #000;
+
+    /* -----------------line cut effect-------------------  */
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+
+    overflow: hidden;
+}
+
+
+/* --------------Idex page for slider--------------- */
+.slide_image{
+    width: 100%;
+    height: 20rem;
+}
+.slide_img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ----------------------For Header---Ainmista > animation Effect to Logo ------- */
+.heartbeat {
+	-webkit-animation: heartbeat 1.5s ease-in-out infinite both;
+	        animation: heartbeat 1.5s ease-in-out infinite both;
+}
+
+@-webkit-keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}
+@keyframes heartbeat {
+  from {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-transform-origin: center center;
+            transform-origin: center center;
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  10% {
+    -webkit-transform: scale(0.91);
+            transform: scale(0.91);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  17% {
+    -webkit-transform: scale(0.98);
+            transform: scale(0.98);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+  33% {
+    -webkit-transform: scale(0.87);
+            transform: scale(0.87);
+    -webkit-animation-timing-function: ease-in;
+            animation-timing-function: ease-in;
+  }
+  45% {
+    -webkit-transform: scale(1);
+            transform: scale(1);
+    -webkit-animation-timing-function: ease-out;
+            animation-timing-function: ease-out;
+  }
+}
+/* -----------Animation logo Effect End ----------- */
+
+/* MEDIA QUERY (RESPONSIVE) */
+
+@media(max-width:1024px) {
+    .product_container{
+        grid-template-columns: repeat(3,1fr);
+        gap: 1rem;
+    }
+    .product_item{
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.2);
+        padding: 1rem;
+    }
+    .product_image{
+        height: 15rem;
+    }
+    .product_title{
+        font-size: 1.1rem;
+    }
+    .product_price{
+        font-size: 0.9rem;
+    }
+    .product_description{
+        font-size: 0.9rem;
+        line-clamp: 2;
+        -webkit-line-clamp: 2;
+    }
+    .product_container .btn{
+        font-size: 1rem;
+    }
+}
+
+@media(max-width:768px) {
+    .product_container, footer{
+        grid-template-columns: repeat(2,1fr);
+    }
+/* -------------Burger Start------------ */
+    .icon_item.hamburger{
+        display: flex;
+    }
+    .menu{
+        display: none;
+    }
+/* -------------Burger End----------  */
+
+.menu{
+    display: none;
+    background-color: #fff;
+    z-index: 10000;
+    position: fixed;
+    
+    left:-110%;
+
+    top: 0;
+    bottom:0;
+
+    width: 300px;
+    box-shadow: 1rem 0 1rem rgba(0, 0, 0, 0.2);
+
+    justify-content: center;
+    align-items: center;
+    transition: .3s ease-in-out;
+}
+.menu_link{
+    flex-direction: column;
+}
+.menu_item{
+    margin-bottom: 1rem;
+}
+}
+
+@media(max-width:500px) {
+    main{
+        padding: 1rem;
+    }
+
+    .product_container,footer, .form_group{
+        grid-template-columns: 1fr !important;
+    }
+
+    .form_container{
+        padding: 2rem;
+    }
+    /* .form_group{
+        grid-template-columns: 1fr;
+    } */
+    .btn{
+        font-size: 1rem;
+    }
+
+/* -------------Login Form-------  */
+    .forget_register{
+        /* display: flex; */
+        flex-direction: column;
+        gap: .5rem;
+        justify-content: center;
+        /* line-height: 1rem; */
+    }
+    
+    .reg_container .goback{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items:center ;
+    gap: 4px;
+}
+}
